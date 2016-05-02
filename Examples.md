@@ -9,7 +9,7 @@ public class Sample {
 	public static void main(String[] args) {
 		// .json is saved in directory on desktop
 		EarthquakeService usgs = new EarthquakeService(true, "/Users/janedoe/Desktop/cache");
-		List<Earthquake> quakes = usgs.getEarthquakes("significant", "month");
+		List<Earthquake> quakes = usgs.getEarthquakes();
 
 		for(Earthquake quake : quakes) {
 			System.out.println(quake.getDescription());
